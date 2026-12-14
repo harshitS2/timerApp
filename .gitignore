@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Android Studio / IntelliJ / Kotlin / VS Code
+.idea/
+.vscode/
+*.iml
+.kotlin/
+local.properties
+
+# Keystore & Signing Secrets
+keystore.properties
+*.keystore
+*.jks
+*.p12
+
+# Built APKs / AABs
+*.apk
+*.ap_
+*.aab
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db

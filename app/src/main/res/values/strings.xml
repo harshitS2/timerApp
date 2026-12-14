@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TimerApp</string>
+    <string name="timer_complete">Timer Complete</string>
+    <string name="timer_warning">Timer Warning</string>
+    <string name="checklist_reminder">Checklist Reminder</string>
+    <string name="snooze_5min">Snooze 5 min</string>
+    <string name="mark_done">Mark Done</string>
+    <string name="notification_channel_timer">Timer Completion</string>
+    <string name="notification_channel_timer_warning">Timer Warnings</string>
+    <string name="notification_channel_checklist">Checklist Reminders</string>
+    <string name="notification_channel_checklist_critical">Critical Checklist Alerts</string>
+</resources>
