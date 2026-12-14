@@ -18,6 +18,7 @@ keystore.properties
 
 # Built APKs / AABs
 *.apk
+!releases/*.apk
 *.ap_
 *.aab
 
